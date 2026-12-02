@@ -1,0 +1,9 @@
+{
+  "name": "caramel/sanctum",
+  "version": "0.1.0",
+  "description": "Lightweight API token authentication and SPA cookie auth for Caramel",
+  "require": {},
+  "providers": ["caramel::sanctum::SanctumServiceProvider"],
+  "config": "config.hpp",
+  "migrations": ["create_personal_access_tokens_table"]
+}
