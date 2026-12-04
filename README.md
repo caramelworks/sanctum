@@ -28,7 +28,7 @@ public:
 
     std::string auth_id()       const { return std::to_string(id); }
     std::string auth_password() const { return password_hash; }
-    std::string sanctum_type()  const { return "App\\Models\\User"; }
+    std::string sanctum_type()  const { return "User"; }
 };
 ```
 

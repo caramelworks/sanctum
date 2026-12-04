@@ -72,7 +72,7 @@ inline std::string random_string(int length) {
 struct PersonalAccessToken {
     int64_t     id            = 0;
     std::string tokenable_id;              // e.g. user's primary key as string
-    std::string tokenable_type;            // e.g. "App\\Models\\User"
+    std::string tokenable_type;            // e.g. "User"
     std::string name;                      // human label ("mobile-app")
     std::string token;                     // SHA-256 hex of the secret part
     std::vector<std::string> abilities;    // ["read", "write"] or ["*"]

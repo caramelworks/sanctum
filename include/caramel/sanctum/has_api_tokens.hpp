@@ -5,7 +5,7 @@
 //   class User : public HasApiTokens<User> {
 //     // ...
 //     std::string auth_id() const { return std::to_string(id); }
-//     std::string sanctum_type() const { return "App\\Models\\User"; }
+//     std::string sanctum_type() const { return "User"; }
 //   };
 //
 //   auto token = user.create_token("mobile-app", {"server:read"});
